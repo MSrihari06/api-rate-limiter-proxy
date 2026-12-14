@@ -1,0 +1,30 @@
+{
+  "name": "api-rate-limiter-proxy",
+  "version": "1.0.0",
+  "description": "Distributed API rate limiter & reverse proxy supporting Token Bucket and Sliding Window algorithms, Redis/in-memory stores, circuit breaking, and live latency metrics.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "benchmark": "node scripts/benchmark.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "rate-limiter",
+    "reverse-proxy",
+    "token-bucket",
+    "sliding-window",
+    "circuit-breaker",
+    "redis",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ioredis": "^5.6.1"
+  }
+}
